@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "Cysharp/Actions",
+    "synced_tag": "1.4.3",
+    "synced_commit": "a9fcd058f1ebdd753120a58da4c901d3dd44c532",
+    "archived": false
+  }
+}
